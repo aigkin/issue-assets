@@ -1,0 +1,8 @@
+#!name=Orca Relay Auto
+#!desc=仅对 Orca Relay 分流。日本、香港、新加坡、台湾节点自动测速，周期 600 秒，公差 50 毫秒。请停用其他 Orca Relay 模块。
+
+[Proxy Group]
+OrcaRelayAuto = url-test,url=https://asia.probe.relay.onorca.dev/health,interval=600,tolerance=50,timeout=5,policy-regex-filter=🇯🇵|日本|东京|東京|大阪|Japan|Tokyo|Osaka|🇭🇰|香港|Hong Kong|HongKong|🇸🇬|新加坡|狮城|獅城|Singapore|🇹🇼|台湾|台灣|臺灣|台北|臺北|Taiwan|Taipei|(^|[^A-Za-z])(JP|HK|SG|TW)([^A-Za-z]|$)
+
+[Rule]
+DOMAIN-SUFFIX,relay.onorca.dev,OrcaRelayAuto
