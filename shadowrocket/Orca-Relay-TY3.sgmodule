@@ -1,0 +1,8 @@
+#!name=Orca Relay TY-3
+#!desc=仅为 Orca Relay 筛选日本 TY-3 节点。请在代理分组中确认订阅来源，未匹配时请停用。
+
+[Proxy Group]
+OrcaRelayTY3 = select,policy-regex-filter=日本-TY-3-流量倍率:0[.]6,select=0
+
+[Rule]
+DOMAIN-SUFFIX,relay.onorca.dev,OrcaRelayTY3
