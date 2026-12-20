@@ -1,0 +1,5 @@
+#!name=Orca Relay Proxy
+#!desc=仅让 Orca Relay 使用首页所选代理。请勿与 TY-3 模块同时启用。
+
+[Rule]
+DOMAIN-SUFFIX,relay.onorca.dev,PROXY
